@@ -48,15 +48,15 @@
   <header>
     <p class="kicker">Carapex</p>
     <h1>Notation privacy policy</h1>
-    <p class="meta">Last updated 4 December 2026 · first effective 23 November 2026 · applies to Notation 0.9 (beta) for Android</p>
+    <p class="meta">Last updated 12 December 2026 · first effective 23 November 2026 · applies to Notation 0.9 (beta) for Android</p>
   </header>
 
   <div class="card">
     <p><strong>In short:</strong> your notebooks stay on your tablet. Notation has no accounts,
-    no ads, no analytics and no server of its own. Only one thing goes online, and only when you
-    use it: translation. Downloading a language and using Translate rely on Google’s ML Kit,
-    which sends Google limited technical information — never your notes or the text you
-    translate.</p>
+    no ads, no analytics and no server of its own. Only two things go online, and only when you
+    turn them on: translation and handwriting recognition. Both use Google’s ML Kit to download
+    a language pack and send Google limited technical information — never your notes, your
+    handwriting or the text you translate.</p>
   </div>
 
   <p>Notation is a notes app for writing by hand and reading PDFs on Android tablets. It is
@@ -91,9 +91,24 @@
       <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit
       data disclosure</a>.</li>
   </ul>
-  <p>Notation doesn’t use ML Kit until you open Translate or the translation languages in
-  Settings. Looking up a word’s meaning uses a dictionary built into the app and works
-  offline.</p>
+  <p>Notation doesn’t use ML Kit until you open Translate, open the translation languages in
+  Settings, or turn on handwriting recognition. Looking up a word’s meaning uses a dictionary
+  built into the app and works offline.</p>
+
+  <h2>Handwriting recognition</h2>
+  <p>Notation can read your handwriting so you can search it and turn it into typed text. It’s
+  off until you turn it on in Settings › Writing.</p>
+  <ul>
+    <li><strong>When you turn it on</strong>, Notation downloads that language’s handwriting
+      model (about 20 MB) from Google’s servers. You can remove it in Settings.</li>
+    <li><strong>Reading your handwriting</strong> happens on your tablet. Your handwriting and
+      the words read from it are never sent anywhere.</li>
+    <li>The words found are kept in Notation’s private storage for search. They aren’t
+      included in exports or backups, and turning recognition off deletes them.</li>
+    <li>As with translation, ML Kit sends Google limited technical information (device and app
+      details, an identifier for this installation, performance figures, error codes and the
+      language chosen), encrypted, and does not pass it to third parties.</li>
+  </ul>
 
 
   <h2>Backups you choose</h2>
@@ -110,7 +125,11 @@
   <h2>Sharing, importing and the clipboard</h2>
   <ul>
     <li>When you share or export a notebook or page, it goes only to the app you choose.</li>
-    <li>When you import a PDF or image, Notation reads only the file you pick.</li>
+    <li>When you import, open or share a file into Notation (a PDF, book, document or image),
+      Notation reads only that file.</li>
+    <li>A PDF that’s locked with a password comes into Notation as an unlocked copy, so you
+      can write on it. Notation doesn’t keep the password. Exports and backups of that
+      notebook aren’t password-protected.</li>
     <li>Notation reads your clipboard only when you choose Paste.</li>
   </ul>
 
